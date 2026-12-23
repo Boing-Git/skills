@@ -1,0 +1,7 @@
+# What Claude syncs into ~/.claude/skills and its trash, a skill's eval runs,
+# and the downloads the charles-* skills were taken from
+synced/
+.trash/
+game-expert-workspace/
+charles-skills-main/
+*.zip
