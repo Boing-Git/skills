@@ -64,8 +64,8 @@ run `npm install --prefix scripts` once from this folder.
 
 ## Pairs with
 
-[charles-ux-animation](../../design/charles-ux-animation/) if you want the glass to move differently, and
-[charles-polish](../../design/charles-polish/) for a last pass on the page around it.
+[charles-ux-animation](../charles-ux-animation/) if you want the glass to move differently, and
+[charles-polish](../charles-polish/) for a last pass on the page around it.
 
 ## Credits
 

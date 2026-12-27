@@ -48,7 +48,7 @@ calls.
 
 ## Pairs with
 
-[charles-color-analysis](../../design/charles-color-analysis/) to check a palette.
+[charles-color-analysis](../charles-color-analysis/) to check a palette.
 
 ## Credits
 

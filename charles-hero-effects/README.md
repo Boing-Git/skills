@@ -77,9 +77,9 @@ sheet keeps its square outline and its ends fold under, shaded) and only runs in
 
 ## Pairs with
 
-[charles-unreasonable-craft](../../design/charles-unreasonable-craft/) to design the page itself first,
-[charles-ux-animation](../../design/charles-ux-animation/) for how the rest of the page moves, and
-[charles-polish](../../design/charles-polish/) for the last pass on the details.
+[charles-unreasonable-craft](../charles-unreasonable-craft/) to design the page itself first,
+[charles-ux-animation](../charles-ux-animation/) for how the rest of the page moves, and
+[charles-polish](../charles-polish/) for the last pass on the details.
 
 ## Credits
 

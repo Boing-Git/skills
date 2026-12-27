@@ -35,10 +35,10 @@ Nothing beyond your agent.
 
 ## Pairs with
 
-[charles-polish](../../design/charles-polish/) for the details people feel, like hit areas, focus and layout shift,
-[charles-unslop](../../design/charles-unslop/) first if the screen still looks AI-made,
-[charles-color-analysis](../../design/charles-color-analysis/) when the colours themselves are the problem, and
-[charles-ux-animation](../../design/charles-ux-animation/) for how it moves and responds.
+[charles-polish](../charles-polish/) for the details people feel, like hit areas, focus and layout shift,
+[charles-unslop](../charles-unslop/) first if the screen still looks AI-made,
+[charles-color-analysis](../charles-color-analysis/) when the colours themselves are the problem, and
+[charles-ux-animation](../charles-ux-animation/) for how it moves and responds.
 
 ## Credits
 

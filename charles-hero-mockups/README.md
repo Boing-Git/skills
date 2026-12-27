@@ -42,7 +42,7 @@ check that reads every word back only runs on macOS.
 
 ## Pairs with
 
-[charles-color-analysis](../../design/charles-color-analysis/) to check the palette, and
-[charles-unreasonable-craft](../../design/charles-unreasonable-craft/) to build the real page.
+[charles-color-analysis](../charles-color-analysis/) to check the palette, and
+[charles-unreasonable-craft](../charles-unreasonable-craft/) to build the real page.
 
 It was called `charles-accent-heroes` until 16 Nov 2026.
