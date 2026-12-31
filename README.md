@@ -25,6 +25,7 @@ This folder is on the Games drive, which the system mounts at boot (`~/Nixos`, `
 | `graphify` | Questions about a codebase, answered from a graph of it |
 | `lively-ux` | Motion, feedback and personality for a dull interface |
 | `m3e-ui` | Material 3 Expressive with Google's real numbers |
+| `pixel-car-game` | A 3D car game that reads as pixel art: drifting, weather, repairs, models and story |
 | `ux-expert` | UX in the manner of Material 3 Expressive and Apple's guidelines |
 | `charles-app-audit` | What can get a quickly built app hacked, sued or a surprise bill |
 | `charles-color-analysis` | Measuring and fixing the colour of a picture or palette |
